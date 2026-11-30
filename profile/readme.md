@@ -114,14 +114,14 @@
 
 ## 🔐 Безопасность и правовые документы
 
-- [Политика безопасности](security.md) — как сообщить об уязвимости.
+- [Политика безопасности](../security.md) — как сообщить об уязвимости.
 - [Политика обработки персональных данных](https://passport.thescript.agency/policy)
 
 ## 🤝 Сообщество и поддержка
 
-- [Кодекс поведения](code-of-conduct.md)
-- [Contributing Guide](contributing.md)
-- [Поддержка](support.md)
+- [Кодекс поведения](../code-of-conduct.md)
+- [Contributing Guide](../contributing.md)
+- [Поддержка](../support.md)
 
 ---
 
