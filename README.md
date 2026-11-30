@@ -1,6 +1,5 @@
 <div align="center">
   <a href="https://thescript.agency">
-    <!-- Замените ссылку на актуальный URL вашего логотипа -->
     <img src="https://thescript.agency/logo-mini.svg" alt="Script Agency Logo" width="250" />
   </a>
 
@@ -106,6 +105,22 @@
     </td>
   </tr>
 </table>
+
+---
+
+## 📚 Публичная база знаний
+
+Процессы, архитектура, политики и документооборот — в репозитории **[handbook](https://github.com/Script-agency/handbook)**:
+
+## 🔐 Безопасность и правовые документы
+
+- [Политика безопасности](security.md) — как сообщить об уязвимости.
+- [Политика обработки персональных данных](https://passport.thescript.agency/policy)
+
+## 🤝 Сообщество и поддержка
+
+- [Кодекс поведения](code-of-conduct.md)
+- [Contributing Guide](contributing.md)
 
 ---
 
