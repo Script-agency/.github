@@ -6,8 +6,8 @@
 
 | Вопрос | Куда обращаться | Ожидаемый ответ |
 |---|---|---|
-| 🐞 **Баг в публичном репозитории** | GitHub Issue по шаблону [Bug report](.github/issue_template/bug_report.yml) | Первый ответ — 2–3 рабочих дня |
-| 💡 **Предложение по улучшению** | GitHub Issue по шаблону [Feature request](.github/issue_template/feature_request.yml) | Первый ответ — 3–5 рабочих дней |
+| 🐞 **Баг в публичном репозитории** | GitHub Issue по шаблону [Bug report](issue_template/bug_report.yml) | Первый ответ — 2–3 рабочих дня |
+| 💡 **Предложение по улучшению** | GitHub Issue по шаблону [Feature request](issue_template/feature_request.yml) | Первый ответ — 3–5 рабочих дней |
 | 🔐 **Уязвимость в безопасности** | [security.md](security.md) — **только не публичный issue** | Подтверждение — 2 рабочих дня |
 | 💼 **Коммерческий проект / аудит** | `company@thescript.agency` | 1 рабочий день |
 | 🤝 **Партнёрство / аутсорс** | `company@thescript.agency` | 1–2 рабочих дня |
