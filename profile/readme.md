@@ -121,6 +121,7 @@
 
 - [Кодекс поведения](code-of-conduct.md)
 - [Contributing Guide](contributing.md)
+- [Поддержка](support.md)
 
 ---
 
