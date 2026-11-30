@@ -1,0 +1,47 @@
+name: Feature request
+description: Предложить улучшение или новую функциональность
+title: "[FEATURE] "
+labels: ["enhancement", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за предложение! Опишите проблему и желаемое решение.
+        Чем конкретнее запрос, тем выше шанс, что мы его рассмотрим.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема
+      description: Какую проблему решает предложение? Почему текущего поведения недостаточно?
+      placeholder: "Мне неудобно, потому что ..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+      description: Опишите, как вы видите решение.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Какие ещё варианты вы рассматривали?
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Дополнительный контекст
+      description: Ссылки, скриншоты, примеры из других проектов.
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Подтверждение
+      options:
+        - label: Я ознакомился с Кодексом поведения и Contributing Guide.
+          required: true

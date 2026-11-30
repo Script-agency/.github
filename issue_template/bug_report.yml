@@ -1,0 +1,59 @@
+name: Bug report
+description: Сообщить об ошибке в публичном репозитории
+title: "[BUG] "
+labels: ["bug", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за сообщение об ошибке! Пожалуйста, заполните форму как можно подробнее.
+        **Не используйте этот шаблон для сообщений об уязвимостях** — для этого есть [security.md](../security.md).
+  - type: input
+    id: version
+    attributes:
+      label: Версия / ветка / коммит
+      description: Укажите версию, ветку или хеш коммита, где воспроизводится ошибка.
+      placeholder: "main @ a1b2c3d"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      description: Опишите, как воспроизвести ошибку.
+      placeholder: |
+        1. Открыть ...
+        2. Нажать ...
+        3. Увидеть ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактическое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи / скриншоты / окружение
+      description: Приложите логи, скриншоты, версию ОС, браузера и т.п.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Подтверждение
+      options:
+        - label: Я ознакомился с Кодексом поведения и Политикой безопасности.
+          required: true
+        - label: Это не сообщение об уязвимости.
+          required: true

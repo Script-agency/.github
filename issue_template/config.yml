@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Сообщить об уязвимости
+    url: mailto:company@thescript.agency?subject=[SECURITY]
+    about: Не создавайте публичный issue. Используйте SECURITY.md.
+  - name: Публичная база знаний
+    url: https://github.com/Script-agency/handbook
+    about: Процессы, архитектура, политики и документооборот.
+  - name: Коммерческие вопросы
+    url: mailto:company@thescript.agency
+    about: Запросы на проекты, аудит и сотрудничество.
